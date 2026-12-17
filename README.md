@@ -1,19 +1,22 @@
 # Monitor Control
 
-Control your monitors on Windows with this simple app.
-It uses DDC protocol to allow you to change inputs without any external hardware.
+Lightweight Windows utility to control monitor brightness, contrast, input source, and color settings directly over DDC/CI—no external hardware or on-screen menus required.
 
 <img src="docs/screenshot.png" alt="Monitor Control screenshot" width="400">
 
-## What it can do
+## Features
 
 - Adjust brightness and contrast
-- Switch input source (HDMI, DisplayPort, USB-C...)
-- Change color presets, picture modes and red/green/blue levels
-- Control multiple monitors
+- Switch input source (HDMI, DisplayPort, USB-C, etc.)
+- Change color presets, picture modes, and RGB gain levels
+- Multi-monitor support
 
-## Tech
+## Tech Stack
 
-- C# with Windows Forms (.NET Framework 4)
-- DDC/CI through the Windows monitor API (`dxva2.dll`)
-- Built with `build.bat` using the C# compiler included with Windows
+- **C# / Windows Forms** (.NET Framework 4)
+- **DDC/CI** via the native Windows Monitor Configuration API (`dxva2.dll`)
+- Zero external IDE dependencies—builds with the built-in Windows C# compiler
+
+## Build & Run
+
+Run `build.bat` from the repository root to compile the executable using the C# compiler bundled with Windows, then launch the generated `.exe`.
